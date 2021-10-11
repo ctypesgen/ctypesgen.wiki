@@ -2,7 +2,7 @@
 
 ### Requirements
 
-ctypesgen is available via git: https://github.com/davidjamesca/
+ctypesgen is available via git: https://github.com/ctypesgen/ctypesgen
 
 Only 2 requirements:
 
