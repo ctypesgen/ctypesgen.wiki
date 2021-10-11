@@ -6,7 +6,7 @@ ctypesgen is available via git: https://github.com/davidjamesca/
 
 Only 2 requirements:
 
-  * Python, at least version 2.4
+  * Python, at least version 3
   * A C pre-compiler, if you have a C compiler installed such as GCC you already have one
 
 #### Linux or Mac
