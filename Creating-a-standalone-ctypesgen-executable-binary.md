@@ -14,10 +14,16 @@ source py3venv/bin/activate
 pip3 install pyinstaller ctypesgen
 ```
 
+Note: Alternately, a specific version of ctypesgen can be obtained by pointing pip to a development repo.  
+For example, to fetch the latest top of the tree, one can run...
+```
+pip3 install git+https://github.com/ctypesgen/ctypesgen
+```
+
 ### 3. Build the ctypesgen script into a ctypesgen binary, using pyinstaller
 
 ```
-pyinstaller --onefile ./py3venv/bin/ctypesgen
+pyinstaller --onefile --add-data py3venv/lib/<python-version>/site-packages/ctypesgen:ctypesgen ./py3venv/bin/ctypesgen
 ```
 
 A standalone native executable will now be available at `./dist/ctypesgen`.
